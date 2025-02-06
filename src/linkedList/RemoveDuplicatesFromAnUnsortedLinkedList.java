@@ -8,7 +8,6 @@ import linkedList.ReverseLinkedList.LinkedListNode;
 /**
  * @author smagdum
  * Problem - https://www.naukri.com/code360/problems/remove-duplicates-from-unsorted-linked-list_1069331?source=youtube&campaign=YouTube_Lovebabbar29thJan&utm_source=youtube&utm_medium=affiliate&utm_campaign=YouTube_Lovebabbar29thJan
- * Video 48
  * Solve without using map( solve in n time and 1 space.)
  * 
  * Approach 1 : Use Set, while traversing the LL add elements in the Set and if any duplicate element found
@@ -21,6 +20,8 @@ import linkedList.ReverseLinkedList.LinkedListNode;
  * Approach 3 : Use double for loop and implement it
  * 				TC - O(n^2)
  * 				SC - O(1)
+ * 
+ * Video 48
  */
 public class RemoveDuplicatesFromAnUnsortedLinkedList {
 	public static LinkedListNode<Integer> removeDuplicates(LinkedListNode<Integer> head) {
