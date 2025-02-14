@@ -32,13 +32,13 @@ public class CircularlyLinked {
 	}
 }
 
- class Node {
+ class Node <T>{
 
-	int data;
+	T data;
 	Node next;
 	Node random;
 
-	Node(int data) {
+	Node(T data) {
 		this.data = data;
 		this.next = null;
 		this.random = null;
