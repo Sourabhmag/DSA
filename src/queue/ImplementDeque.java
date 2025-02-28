@@ -3,7 +3,7 @@ package queue;
 /**
  * @author smagdum
  * Problem - https://www.naukri.com/code360/problems/deque_1170059?leftPanelTab=0%3Fsource%3Dyoutube&campaign=LoveBabbar_Codestudio&utm_source=youtube&utm_medium=affiliate&utm_campaign=LoveBabbar_Codestudio&leftPanelTabValue=PROBLEM
- * Video 59
+ * Video 60
  */
 public class ImplementDeque {
 	class Node {

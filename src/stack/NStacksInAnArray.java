@@ -13,6 +13,11 @@ public class NStacksInAnArray {
 	int n;
 	int freeSpot;
 
+	/**
+	 * 
+	 * @param N - Number of stacks
+	 * @param S - size of array
+	 */
 	public NStacksInAnArray(int N, int S) {
 		arr = new int[S];
 		top = new int[N];
