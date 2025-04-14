@@ -9,9 +9,13 @@ package array_2D;
  * 1) Do transpose of the matrix
  * 2) Then reverse every row.
  * 
- * 	1  4  7    Transpose       7  4  1      Reverse      7  4  1
- *  2  5  8  ==============>   8  5  2     ==========>>  8  5  2
- *	3  6  9					   9  6  3      each row     9  6  3
+ * 1 2 3
+ * 4 5 6
+ * 7 8 9
+ * 
+ * 	1  2  3    Transpose       1  4  7      Reverse      7  4  1
+ *  4  5  6  ==============>   2  5  8     ==========>>  8  5  2
+ *	7  8  9					   3  6  9      each row     9  6  3
  */
 public class RotateImage {
 	public void rotate(int[][] matrix) {

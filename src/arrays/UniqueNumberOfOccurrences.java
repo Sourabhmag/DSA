@@ -1,8 +1,9 @@
 package arrays;
 
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Collections;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Map;
+import java.util.Set;
 
 
 /**
@@ -14,29 +15,18 @@ import java.util.Collections;
  */
 public class UniqueNumberOfOccurrences {
 	public boolean uniqueOccurrences(int[] arr) {
-		Arrays.sort(arr);
+        Map<Integer, Integer> map = new HashMap<>();
+        Set<Integer> set = new HashSet<>();
 
-		ArrayList<Integer> freq = new ArrayList<>();
-		int count = 1;
-		for (int i = 1; i < arr.length; i++) {
-			if (arr[i - 1] == arr[i]) {
-				count++;
-			} else {
-				freq.add(count);
-				count = 1;
-			}
-		}
+        for(int val : arr){
+            map.put(val,map.getOrDefault(val, 0)+ 1);
+        }
 
-		freq.add(count);
-		Collections.sort(freq);
-
-		for (int i = 0; i < freq.size() - 1; i++) {
-
-			if (freq.get(i).equals(freq.get(i + 1))) {
-				return false;
-			}
-		}
-
-		return true;
-	}
+        for(int val : map.values()){
+            if(!set.add(val)){
+                return false;
+            }
+        }
+        return true;
+    }
 }
